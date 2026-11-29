@@ -1,0 +1,11 @@
+分割結果:
+output/split/split_00.txt 278 行
+output/split/split_01.txt 278 行
+output/split/split_02.txt 278 行
+output/split/split_03.txt 278 行
+output/split/split_04.txt 278 行
+output/split/split_05.txt 278 行
+output/split/split_06.txt 278 行
+output/split/split_07.txt 278 行
+output/split/split_08.txt 278 行
+output/split/split_09.txt 278 行
