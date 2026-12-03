@@ -2,7 +2,6 @@
 
 import gzip
 import json
-import re
 
 # 入力
 filename = "jawiki-country.json.gz"
