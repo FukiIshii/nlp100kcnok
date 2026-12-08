@@ -51,7 +51,7 @@ request = urllib.request.Request(api_url, headers={"User-Agent": "nlp100-knock"}
 with urllib.request.urlopen(request) as response:
     result = json.loads(response.read().decode("utf-8"))
 
-# 結果から画像のURLを取り出す（pages の下のページ番号は毎回違うので、for で取り出す）
+# 結果から画像のURLを取り出す（pages の下のページ番号はファイルによって違い、前もってわからないので、for で取り出す）
 for page in result["query"]["pages"].values():
     flag_url = page["imageinfo"][0]["url"]
 
